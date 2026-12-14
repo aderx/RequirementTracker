@@ -36,8 +36,6 @@ Chrome/Edge unpacked extension and Native Messaging host for capturing the curre
 - GitLab page updates trigger synchronization without opening the popup. While Chrome runs, the existing 15-minute alarm also checks the latest MR of recorded, active requirements. Background automatic merge checks require a structured GitLab response; login redirects, network errors and unknown responses leave data unchanged.
 - Both the extension and Native Host must be updated. During development, load the extension from the development app's `Contents/Resources/JiraRequirementCaptureExtension`, then set its extension ID and install Native Host from that development app's plugin settings. Reload existing MR tabs after updating the extension.
 
-On an Epic detail page, the toolbar above **Epic中的问题** lets you select multiple issue types, statuses and assignees from the rendered rows. A row must match one selected value in each active filter. **全部** clears that filter, and **重置** clears all filters and restores Jira's original order. Each Epic has its own tab-session settings. Refresh reloads the page and restores the scroll position. Opening the extension popup also adds the toolbar to an already loaded Epic, including while offline.
-
 ## Status test page
 
 - Right-click the extension icon and choose **打开状态测试页**.
